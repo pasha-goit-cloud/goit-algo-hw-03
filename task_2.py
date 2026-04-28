@@ -1,6 +1,6 @@
 import random # Імпортуємо модуль random для генерації випадкових чисел
 
-def get_numbers_ticket(min, max, quantity):
+def get_numbers_ticket(min, max, quantity): 
     '''Генерує набір унікальних випадкових чисел для лотерейного квитка.'''
     # Перевіряємо валідність вхідних даних
     unique_numbers = set() # Використовуємо множину для зберігання унікальних чисел
